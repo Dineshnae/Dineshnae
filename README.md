@@ -17,7 +17,7 @@ Aerospace engineer (MSc, University of Salford), based in Bengaluru, India. Avai
 <li>Grading the whole answer still found two wrong numbers</li>
 <li>Scores this close to the ceiling rank no models, and all cases are public</li>
 </ul>
-<p><a href="https://dineshnae.github.io/#aerotrace">Try the grader in the browser</a> · <a href="https://aerotrace-engineering-agent-evals.dn2066671.chatgpt.site">Benchmark site</a> · <a href="https://github.com/Dineshnae/aerotrace-engineering-agent-evals/blob/main/docs/LIVE_RESULTS.md">Study of 168 trials</a></p>
+<p><a href="https://dineshnae.github.io/#aerotrace">Try the grader in the browser</a> · <a href="https://aerotrace-engineering-agent-evals.dn2066671.chatgpt.site">Benchmark site</a> · <a href="https://github.com/Dineshnae/aerotrace-engineering-agent-evals/blob/main/docs/LIVE_RESULTS.md">Study of 168 trials</a> · <a href="https://github.com/Dineshnae/aerotrace-engineering-agent-evals/blob/main/docs/MODEL_CARD.md">How it was made</a></p>
 <br clear="both">
 <a href="https://github.com/Dineshnae/m6-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/m6-lab-dark.png"><img src="assets/m6-lab-light.png" align="right" width="400" alt="Pressure around the ONERA M6 wing at 65 percent of the half span: the simulated lines follow the wind-tunnel points"></picture></a>
 <h3><a href="https://github.com/Dineshnae/m6-lab">M6 Lab</a></h3>
