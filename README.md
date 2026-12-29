@@ -17,7 +17,7 @@ Aerospace engineer (MSc, University of Salford), based in Bengaluru, India. Avai
 <li>Grading the whole answer still found two wrong numbers</li>
 <li>Scores this close to the ceiling rank no models, and all cases are public</li>
 </ul>
-<p><a href="https://dineshnae.github.io/#aerotrace">Try the grader in the browser</a> · <a href="https://aerotrace-engineering-agent-evals.dn2066671.chatgpt.site">Benchmark site</a> · <a href="https://github.com/Dineshnae/aerotrace-engineering-agent-evals/blob/main/docs/LIVE_RESULTS.md">Study of 168 trials</a> · <a href="https://github.com/Dineshnae/aerotrace-engineering-agent-evals/blob/main/docs/MODEL_CARD.md">How it was made</a></p>
+<p><a href="https://dineshnae.github.io/#aerotrace">Try the grader in the browser</a> · <a href="https://dineshnae.github.io/aerotrace-engineering-agent-evals/">Benchmark site</a> · <a href="https://github.com/Dineshnae/aerotrace-engineering-agent-evals/blob/main/docs/LIVE_RESULTS.md">Study of 168 trials</a> · <a href="https://github.com/Dineshnae/aerotrace-engineering-agent-evals/blob/main/docs/MODEL_CARD.md">How it was made</a></p>
 <br clear="both">
 <a href="https://github.com/Dineshnae/m6-lab"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/m6-lab-dark.png"><img src="assets/m6-lab-light.png" align="right" width="400" alt="Pressure around the ONERA M6 wing at 65 percent of the half span: the simulated lines follow the wind-tunnel points"></picture></a>
 <h3><a href="https://github.com/Dineshnae/m6-lab">M6 Lab</a></h3>
@@ -26,6 +26,7 @@ Aerospace engineer (MSc, University of Salford), based in Bengaluru, India. Avai
 <li>RMS error in pressure coefficient 0.064 in the standard test; NASA's codes reach 0.063 to 0.065 on their finest grids</li>
 <li>Accuracy limits were fixed before the runs. Of the eight with a verdict, three were met and five missed; all are published</li>
 <li>In the two tasks four Claude models solved 6 of 8 trials, 4 of 8 before the limits of one task were corrected in the open</li>
+<li>What decided the wing task: with the settings of its own example the solver writes the friction at the wall a quarter too low on the finest grid, and nothing warns about it. Two of the four models handed that number in</li>
 <li>38 of 42 kinds of wrong answers and shortcuts are stopped; the other four are listed with the reason</li>
 </ul>
 <p>Briefs, graders and a practice set are public; real inputs, references and submissions are not.</p>
@@ -49,9 +50,9 @@ Tasks for clients, all CAD tasks among them, are confidential and not shown. The
 
 | Project | Result | Tools |
 |---|---|---|
-| [Aircraft engine bracket](https://github.com/Dineshnae/engine-bracket-fea-ansys) | 22% lighter at a factor of safety of 1.73; GD&T scheme to ASME Y14.5-2018; pin-bore height ±0.206 mm RSS against ±0.30 mm allowed, ±0.35 mm in the worst case | PTC Creo, ANSYS Mechanical, CATIA V5, Siemens Teamcenter |
-| [Twin-boom surveillance UAV](https://github.com/Dineshnae/twin-boom-uav-design) | From requirements to a 3D-printed model in a team of three; design with 2.2 m span and 2.8 kg take-off weight | SolidWorks, XFLR5, CATIA V5 |
-| [Cessna 172 flight dynamics](https://github.com/Dineshnae/aircraft-flight-dynamics-cessna172) | Short period of 5.60 rad/s with a damping ratio of 0.58, meets the short-period criteria of MIL-F-8785C | MATLAB, Simulink |
+| [Aircraft engine bracket](https://github.com/Dineshnae/engine-bracket-fea-ansys) | MSc dissertation, 2023, extended in 2026: 22% lighter at a factor of safety of 1.73; GD&T scheme to ASME Y14.5-2018; pin-bore height ±0.206 mm RSS against ±0.30 mm allowed, ±0.35 mm in the worst case | PTC Creo, ANSYS Mechanical, CATIA V5, Siemens Teamcenter |
+| [Twin-boom surveillance UAV](https://github.com/Dineshnae/twin-boom-uav-design) | MSc group project, 2022: from requirements to a 3D-printed model in a team of three; design with 2.2 m span and 2.8 kg take-off weight | SolidWorks, XFLR5, CATIA V5 |
+| [Cessna 172 flight dynamics](https://github.com/Dineshnae/aircraft-flight-dynamics-cessna172) | Short period of 5.60 rad/s with a damping ratio of 0.58, meets the short-period criteria of MIL-F-8785C; [results page](https://dineshnae.github.io/aircraft-flight-dynamics-cessna172/) | MATLAB, Simulink |
 | [ReconLoop](https://github.com/Dineshnae/reconloop) · [demo](https://huggingface.co/spaces/dn2066/reconloop) | Matches payments, invoices and bank records. No wrong link by its rules on 20 held-out synthetic batches; a model may only break ties, tested with a mock, not graded; 83 tests | Python, Gradio, GitHub Actions |
 
 ## Experience
@@ -59,9 +60,10 @@ Tasks for clients, all CAD tasks among them, are confidential and not shown. The
 | When | Role |
 |---|---|
 | Nov 2026 to present | **Engineering Expert (contract)**, Turing |
-| Sep 2026 to present | **AI Trainer, Mechanical and Aerospace Engineering Expert (contract)**, Handshake AI Fellowship. Seven expert tasks accepted after multi-stage review, in mechanical CAD, structures and the analysis of test data |
+| Sep 2026 to present | **AI Trainer, Mechanical and Aerospace Engineering Expert (contract)**, Handshake AI Fellowship. Eleven expert tasks accepted after multi-stage review, in mechanical CAD, structures and the analysis of test data |
 | Sep to Nov 2026 | **Aerospace Engineering Expert, AI Training (contract)**, Innodata Inc., via Upwork |
 | Jun to Sep 2026 | **Reinforcement Learning Task Author, Engineering Simulation (contract)**, Alignerr (Labelbox). CFD tasks in OpenFOAM and structural-dynamics tasks in OpenSeesPy |
+| Oct 2025 to May 2026 | **Career break**: return from the United Kingdom to India; Machine Learning Specialization and Airbus Supply Chain Specialist completed |
 | May 2023 to Sep 2025 | **Procurement and Inventory Operations Supervisor**, Tops, Manchester |
 | Oct 2020 to Apr 2021 | **Product Design Engineer (intern)**, Black Space Research and Development. Finite-element model of a truck rear underrun guard |
 
